@@ -1,773 +1,1006 @@
-BEGIN:VCALENDAR
-VERSION:2.0
-PRODID:-//Waterhoorn Lane Swimming Auto//EN
-X-WR-TIMEZONE:Europe/Amsterdam
-BEGIN:VEVENT
-UID:86eada07-3359-4aa7-9797-dc2fe25f46a9@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20261217T073000
-DTEND;TZID=Europe/Amsterdam:20261217T090000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:fb3741f0-e064-4ab8-aa6e-c0a04b30c656@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20261217T190000
-DTEND;TZID=Europe/Amsterdam:20261217T210000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:141096a7-d2b0-466f-b648-c801373dfe7e@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20261218T073000
-DTEND;TZID=Europe/Amsterdam:20261218T094000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:59449be2-470a-4106-bcb5-fa4e24e7865c@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20261220T083000
-DTEND;TZID=Europe/Amsterdam:20261220T103000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:f8b72454-04f1-4ba9-9293-cbde28f9ccdb@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20261221T073000
-DTEND;TZID=Europe/Amsterdam:20261221T094000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:562fd67c-63c6-4da2-99b3-e4686e719a28@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20261221T120000
-DTEND;TZID=Europe/Amsterdam:20261221T133000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:ea7f9e98-7c14-47d2-88c5-f80d018e57bd@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20261221T190000
-DTEND;TZID=Europe/Amsterdam:20261221T210000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:cb22b743-d9e2-4278-9e20-1ac1dcb0425b@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20261222T073000
-DTEND;TZID=Europe/Amsterdam:20261222T090000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:0cfe8f39-8f30-4ee7-85fc-bb16968ccf5b@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20261222T190000
-DTEND;TZID=Europe/Amsterdam:20261222T210000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:b8a0be02-c97f-49d3-b40d-7ad253274823@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20261223T073000
-DTEND;TZID=Europe/Amsterdam:20261223T090000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:fdf0a37a-b2d6-4245-9c50-f6901455e652@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20261223T103000
-DTEND;TZID=Europe/Amsterdam:20261223T133000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:fc4791ef-7ae9-492a-9a4f-d1130c556944@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20261223T180000
-DTEND;TZID=Europe/Amsterdam:20261223T200000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:befa78ae-31f2-4b18-9561-428686de4bec@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20261224T073000
-DTEND;TZID=Europe/Amsterdam:20261224T084500
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:868c3ddf-7572-43e2-8a83-1a3105590e55@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20261227T083000
-DTEND;TZID=Europe/Amsterdam:20261227T103000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:950ed089-4f24-4e18-8ca4-7e8dc1c04b87@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20261228T073000
-DTEND;TZID=Europe/Amsterdam:20261228T094000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:a2484d67-8c31-4cb3-8f1d-ae242a7b5118@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20261228T190000
-DTEND;TZID=Europe/Amsterdam:20261228T210000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:d4ee625e-1d33-4294-8cc5-b7795b919f36@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20261229T073000
-DTEND;TZID=Europe/Amsterdam:20261229T090000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:6e6c932b-fd9f-43a0-8f40-065cb4d14ca4@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20261229T190000
-DTEND;TZID=Europe/Amsterdam:20261229T210000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:7c37640f-fabd-4cf2-8a76-9579aa3e39f4@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20261230T073000
-DTEND;TZID=Europe/Amsterdam:20261230T090000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:165017d3-9b46-4a72-ac55-d425ee577708@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20261230T103000
-DTEND;TZID=Europe/Amsterdam:20261230T133000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:71928c62-b8d2-47cd-9091-730dcee0e7bd@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20261230T180000
-DTEND;TZID=Europe/Amsterdam:20261230T200000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:bc4ce36e-7ec0-47db-a0f6-4283e35d00ad@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20261231T073000
-DTEND;TZID=Europe/Amsterdam:20261231T084500
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:c0eb01d9-ba10-440a-95fa-c9b4288cedce@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270103T083000
-DTEND;TZID=Europe/Amsterdam:20270103T103000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:0ff27cc0-cd3b-4ccb-b83f-4dd8caa069df@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270104T073000
-DTEND;TZID=Europe/Amsterdam:20270104T094000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:fc5b199e-6f7e-49fd-a9f9-5cc2c38f2aab@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270104T190000
-DTEND;TZID=Europe/Amsterdam:20270104T210000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:aff33024-5ac4-476d-af3c-7f8e8b4c080c@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270105T073000
-DTEND;TZID=Europe/Amsterdam:20270105T090000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:cfc6ab7a-3fd9-46c3-8b93-f658396d6fc4@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270105T190000
-DTEND;TZID=Europe/Amsterdam:20270105T210000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:bbe2c1b9-12ca-4f76-ad99-836fc11541ae@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270106T073000
-DTEND;TZID=Europe/Amsterdam:20270106T090000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:5ca13f9b-fc41-4a10-91d1-e47e1b6678bb@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270106T103000
-DTEND;TZID=Europe/Amsterdam:20270106T133000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:d2005a16-1413-416e-9f77-733c35f3fe82@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270106T180000
-DTEND;TZID=Europe/Amsterdam:20270106T200000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:e5cce595-69b8-471f-b036-eb134a2d8515@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270107T073000
-DTEND;TZID=Europe/Amsterdam:20270107T090000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:00771857-b4aa-46ce-b7d3-ba6e19b46ea8@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270107T190000
-DTEND;TZID=Europe/Amsterdam:20270107T210000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:9a72375b-51b9-42cc-bdab-9746ea32469f@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270108T073000
-DTEND;TZID=Europe/Amsterdam:20270108T094000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:2e9d5213-d7b6-4be5-939e-d4c2098662b9@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270110T083000
-DTEND;TZID=Europe/Amsterdam:20270110T103000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:28c9009c-d987-4e62-ab94-2292071ba6f5@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270111T073000
-DTEND;TZID=Europe/Amsterdam:20270111T094000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:ee347103-2027-4cbd-9878-7767ce31dc0f@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270111T190000
-DTEND;TZID=Europe/Amsterdam:20270111T210000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:fd92ea18-bbd3-4c8c-b751-2c2a9e0a4282@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270112T073000
-DTEND;TZID=Europe/Amsterdam:20270112T090000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:fc56b98c-e6a9-4432-a132-e3f633a8976b@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270112T190000
-DTEND;TZID=Europe/Amsterdam:20270112T210000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:04d28966-4432-445e-8111-7d7c44aa0eeb@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270113T073000
-DTEND;TZID=Europe/Amsterdam:20270113T090000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:ee7f4038-f1e2-49c8-ad19-ba6f2acfc456@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270113T103000
-DTEND;TZID=Europe/Amsterdam:20270113T133000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:70ed805a-af48-4423-88f6-d734dfecd500@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270113T180000
-DTEND;TZID=Europe/Amsterdam:20270113T200000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:c1dd2bbe-f410-4d99-be4e-62391cd3581c@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270114T073000
-DTEND;TZID=Europe/Amsterdam:20270114T090000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:db021a62-bb5e-4f08-919a-6cf14ce10330@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270114T190000
-DTEND;TZID=Europe/Amsterdam:20270114T210000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:a9bf3bba-fac8-44da-be6d-fb331290f27b@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270115T073000
-DTEND;TZID=Europe/Amsterdam:20270115T094000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:5a0be627-9e3a-43fb-aeb9-4f943eb9bedb@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270117T083000
-DTEND;TZID=Europe/Amsterdam:20270117T103000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:6f4d029e-d6b3-4c93-a4cd-ec912127050b@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270118T073000
-DTEND;TZID=Europe/Amsterdam:20270118T094000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:3ef86e10-f5b0-4685-b549-b69d9f3b7159@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270118T190000
-DTEND;TZID=Europe/Amsterdam:20270118T210000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:4bdede02-9348-4ec1-9e24-47dd188e7221@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270119T073000
-DTEND;TZID=Europe/Amsterdam:20270119T090000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:c96c6a72-02a7-4bef-8d48-c83a53c07a9e@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270119T190000
-DTEND;TZID=Europe/Amsterdam:20270119T210000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:e388ab46-4add-4287-9e33-4fd81db69bfc@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270120T073000
-DTEND;TZID=Europe/Amsterdam:20270120T090000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:d0d6f651-d53d-4bc3-92b8-ea7a61f41cc9@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270120T103000
-DTEND;TZID=Europe/Amsterdam:20270120T133000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:3a5e5e5c-ede1-4969-b9a2-b2b69ac8de08@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270120T180000
-DTEND;TZID=Europe/Amsterdam:20270120T200000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:a8fb122c-7e84-4d4d-b139-2cfcb6206ae6@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270121T073000
-DTEND;TZID=Europe/Amsterdam:20270121T090000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:28778581-81d2-4ccb-8895-036b1ba9d246@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270121T190000
-DTEND;TZID=Europe/Amsterdam:20270121T210000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:06556ce7-d6d4-40ff-9754-7819d498352f@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270122T073000
-DTEND;TZID=Europe/Amsterdam:20270122T094000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:e8a1bd3f-af11-4857-bc22-4ffa6150a135@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270124T083000
-DTEND;TZID=Europe/Amsterdam:20270124T103000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:be65d674-aa95-4620-b28f-aed74d3f6839@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270125T073000
-DTEND;TZID=Europe/Amsterdam:20270125T094000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:d14e64b5-35a2-4b7e-9dc3-8b44b511f7ae@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270125T190000
-DTEND;TZID=Europe/Amsterdam:20270125T210000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:f6f159c6-6bfe-4e6b-bd02-db772f1f6aea@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270126T073000
-DTEND;TZID=Europe/Amsterdam:20270126T090000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:f8705c1b-c890-4597-a8c3-087452a1f495@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270126T190000
-DTEND;TZID=Europe/Amsterdam:20270126T210000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:1fe32a5b-ebf0-4454-a0a3-a9ee1374e744@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270127T073000
-DTEND;TZID=Europe/Amsterdam:20270127T090000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:f4c25f05-12ef-4350-a1a1-787c65a12db0@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270127T103000
-DTEND;TZID=Europe/Amsterdam:20270127T133000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:c9c8f5ff-3c45-4194-b61b-2262c290b5c4@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270127T180000
-DTEND;TZID=Europe/Amsterdam:20270127T200000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:f4e21fa3-a102-45a3-96fc-df94a71fc336@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270128T073000
-DTEND;TZID=Europe/Amsterdam:20270128T090000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:ddea9f69-e2a0-40e4-99ea-b087a2c28ef7@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270128T190000
-DTEND;TZID=Europe/Amsterdam:20270128T210000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:0121ca4f-c73b-424d-976f-08afdde34184@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270129T073000
-DTEND;TZID=Europe/Amsterdam:20270129T094000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:9ffd1141-a7cc-4cd1-84a3-58beb81309e5@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270131T083000
-DTEND;TZID=Europe/Amsterdam:20270131T103000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:0d990b09-876f-4e78-8f05-05e6eee0037b@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270201T073000
-DTEND;TZID=Europe/Amsterdam:20270201T094000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:7156e1e6-5311-430f-812e-a87a0693c555@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270201T190000
-DTEND;TZID=Europe/Amsterdam:20270201T210000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:2af51a08-7a9b-4f1a-868d-1913288b6f50@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270202T073000
-DTEND;TZID=Europe/Amsterdam:20270202T090000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:0d5bcc3c-a321-4351-a00b-9af7d79d3f4d@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270202T190000
-DTEND;TZID=Europe/Amsterdam:20270202T210000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:b36fc1f8-9094-4924-9822-bf3fa6ca5110@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270203T073000
-DTEND;TZID=Europe/Amsterdam:20270203T090000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:73b3e2cc-2e78-407b-8e8a-6fe61a185b28@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270203T103000
-DTEND;TZID=Europe/Amsterdam:20270203T133000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:0a788561-9aea-49b8-8217-792e9e3e678c@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270203T180000
-DTEND;TZID=Europe/Amsterdam:20270203T200000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:9f2aee9f-49cd-42f8-a2b2-f357cc815bd0@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270204T073000
-DTEND;TZID=Europe/Amsterdam:20270204T090000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:cadced74-e0d6-49b9-bc71-4d1a68f25199@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270204T190000
-DTEND;TZID=Europe/Amsterdam:20270204T210000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:dbdcae59-2320-4f9f-b2dd-db2afbc499ea@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270205T073000
-DTEND;TZID=Europe/Amsterdam:20270205T094000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:1a9b62b7-a39e-445a-b18a-dc76992e00b0@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270207T083000
-DTEND;TZID=Europe/Amsterdam:20270207T103000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:02650d1b-ace6-46b7-a7b8-277c22e8a80e@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270208T073000
-DTEND;TZID=Europe/Amsterdam:20270208T094000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:8a520b90-3dd8-4248-98cf-85ddd916bef5@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270208T190000
-DTEND;TZID=Europe/Amsterdam:20270208T210000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:95aed69e-d673-4893-ab98-7d64feb8a7a8@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270209T073000
-DTEND;TZID=Europe/Amsterdam:20270209T090000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:4304599f-258b-46a6-8efa-06ade5f92449@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270209T190000
-DTEND;TZID=Europe/Amsterdam:20270209T210000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:648a1f9a-35ef-4df7-bbe7-1a5d379046e6@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270210T073000
-DTEND;TZID=Europe/Amsterdam:20270210T090000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:a7eb5b7f-3c22-47ec-b2f8-c4dc552c7229@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270210T103000
-DTEND;TZID=Europe/Amsterdam:20270210T133000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:4c7cbdf4-ab98-41f1-8546-258005e3691b@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270210T180000
-DTEND;TZID=Europe/Amsterdam:20270210T200000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:1949fa73-ff62-437b-a812-dae8e0f32660@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270211T073000
-DTEND;TZID=Europe/Amsterdam:20270211T090000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:61014d21-0138-4574-a15e-d0c69fbc1587@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270211T190000
-DTEND;TZID=Europe/Amsterdam:20270211T210000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:4a59d3e8-c194-4d65-945d-5837b56c1219@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270212T073000
-DTEND;TZID=Europe/Amsterdam:20270212T094000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:5c68b661-f28c-4a09-99bf-223467ca1633@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270214T083000
-DTEND;TZID=Europe/Amsterdam:20270214T103000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:e821648a-ef9e-43e1-9e61-f1b955c7cdb4@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270215T073000
-DTEND;TZID=Europe/Amsterdam:20270215T094000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:0bdaae39-578a-4cd8-8d95-bd611d02789f@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270215T190000
-DTEND;TZID=Europe/Amsterdam:20270215T210000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:b375ea83-9538-47d6-907e-4b9402c825fa@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270216T073000
-DTEND;TZID=Europe/Amsterdam:20270216T090000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:f3f5d86d-5236-4f73-b252-0b6f315d672b@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270216T190000
-DTEND;TZID=Europe/Amsterdam:20270216T210000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:6f954f5a-97f5-45be-b381-8562bc564e1a@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270217T073000
-DTEND;TZID=Europe/Amsterdam:20270217T090000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:6f550fd4-c316-40b7-af57-f03e634e9713@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270217T103000
-DTEND;TZID=Europe/Amsterdam:20270217T133000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-BEGIN:VEVENT
-UID:1a28e7df-dbc4-4de9-8752-9cc3790546cd@waterhoorn-lane-swim
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART;TZID=Europe/Amsterdam:20270217T180000
-DTEND;TZID=Europe/Amsterdam:20270217T200000
-LOCATION:Zwembad De Waterhoorn, Holenweg 14E, 1624 PB Hoorn
-DESCRIPTION:Automatically generated from the Optisport lane swimming timetable.
-END:VEVENT
-END:VCALENDAR
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Waterhoorn Lane Swimming Auto//EN
+X-WR-TIMEZONE:Europe/Amsterdam
+BEGIN:VEVENT
+UID:141096a7-d2b0-466f-b648-c801373dfe7e@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20261218T063000Z
+DTEND:20261218T084000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:59449be2-470a-4106-bcb5-fa4e24e7865c@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20261220T073000Z
+DTEND:20261220T093000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:f8b72454-04f1-4ba9-9293-cbde28f9ccdb@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20261221T063000Z
+DTEND:20261221T084000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:562fd67c-63c6-4da2-99b3-e4686e719a28@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20261221T110000Z
+DTEND:20261221T123000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:ea7f9e98-7c14-47d2-88c5-f80d018e57bd@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20261221T180000Z
+DTEND:20261221T200000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:cb22b743-d9e2-4278-9e20-1ac1dcb0425b@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20261222T063000Z
+DTEND:20261222T080000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:0cfe8f39-8f30-4ee7-85fc-bb16968ccf5b@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20261222T180000Z
+DTEND:20261222T200000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:b8a0be02-c97f-49d3-b40d-7ad253274823@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20261223T063000Z
+DTEND:20261223T080000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:fdf0a37a-b2d6-4245-9c50-f6901455e652@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20261223T093000Z
+DTEND:20261223T123000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:fc4791ef-7ae9-492a-9a4f-d1130c556944@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20261223T170000Z
+DTEND:20261223T190000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:befa78ae-31f2-4b18-9561-428686de4bec@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20261224T063000Z
+DTEND:20261224T074500Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:868c3ddf-7572-43e2-8a83-1a3105590e55@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20261227T073000Z
+DTEND:20261227T093000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:950ed089-4f24-4e18-8ca4-7e8dc1c04b87@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20261228T063000Z
+DTEND:20261228T084000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:a2484d67-8c31-4cb3-8f1d-ae242a7b5118@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20261228T180000Z
+DTEND:20261228T200000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:d4ee625e-1d33-4294-8cc5-b7795b919f36@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20261229T063000Z
+DTEND:20261229T080000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:6e6c932b-fd9f-43a0-8f40-065cb4d14ca4@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20261229T180000Z
+DTEND:20261229T200000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:7c37640f-fabd-4cf2-8a76-9579aa3e39f4@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20261230T063000Z
+DTEND:20261230T080000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:165017d3-9b46-4a72-ac55-d425ee577708@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20261230T093000Z
+DTEND:20261230T123000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:71928c62-b8d2-47cd-9091-730dcee0e7bd@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20261230T170000Z
+DTEND:20261230T190000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:bc4ce36e-7ec0-47db-a0f6-4283e35d00ad@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20261231T063000Z
+DTEND:20261231T074500Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:c0eb01d9-ba10-440a-95fa-c9b4288cedce@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270103T073000Z
+DTEND:20270103T093000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:0ff27cc0-cd3b-4ccb-b83f-4dd8caa069df@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270104T063000Z
+DTEND:20270104T084000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:fc5b199e-6f7e-49fd-a9f9-5cc2c38f2aab@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270104T180000Z
+DTEND:20270104T200000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:aff33024-5ac4-476d-af3c-7f8e8b4c080c@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270105T063000Z
+DTEND:20270105T080000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:cfc6ab7a-3fd9-46c3-8b93-f658396d6fc4@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270105T180000Z
+DTEND:20270105T200000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:bbe2c1b9-12ca-4f76-ad99-836fc11541ae@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270106T063000Z
+DTEND:20270106T080000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:5ca13f9b-fc41-4a10-91d1-e47e1b6678bb@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270106T093000Z
+DTEND:20270106T123000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:d2005a16-1413-416e-9f77-733c35f3fe82@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270106T170000Z
+DTEND:20270106T190000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:e5cce595-69b8-471f-b036-eb134a2d8515@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270107T063000Z
+DTEND:20270107T080000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:00771857-b4aa-46ce-b7d3-ba6e19b46ea8@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270107T180000Z
+DTEND:20270107T200000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:9a72375b-51b9-42cc-bdab-9746ea32469f@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270108T063000Z
+DTEND:20270108T084000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:2e9d5213-d7b6-4be5-939e-d4c2098662b9@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270110T073000Z
+DTEND:20270110T093000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:28c9009c-d987-4e62-ab94-2292071ba6f5@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270111T063000Z
+DTEND:20270111T084000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:ee347103-2027-4cbd-9878-7767ce31dc0f@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270111T180000Z
+DTEND:20270111T200000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:fd92ea18-bbd3-4c8c-b751-2c2a9e0a4282@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270112T063000Z
+DTEND:20270112T080000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:fc56b98c-e6a9-4432-a132-e3f633a8976b@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270112T180000Z
+DTEND:20270112T200000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:04d28966-4432-445e-8111-7d7c44aa0eeb@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270113T063000Z
+DTEND:20270113T080000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:ee7f4038-f1e2-49c8-ad19-ba6f2acfc456@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270113T093000Z
+DTEND:20270113T123000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:70ed805a-af48-4423-88f6-d734dfecd500@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270113T170000Z
+DTEND:20270113T190000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:c1dd2bbe-f410-4d99-be4e-62391cd3581c@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270114T063000Z
+DTEND:20270114T080000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:db021a62-bb5e-4f08-919a-6cf14ce10330@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270114T180000Z
+DTEND:20270114T200000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:a9bf3bba-fac8-44da-be6d-fb331290f27b@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270115T063000Z
+DTEND:20270115T084000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:5a0be627-9e3a-43fb-aeb9-4f943eb9bedb@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270117T073000Z
+DTEND:20270117T093000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:6f4d029e-d6b3-4c93-a4cd-ec912127050b@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270118T063000Z
+DTEND:20270118T084000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:3ef86e10-f5b0-4685-b549-b69d9f3b7159@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270118T180000Z
+DTEND:20270118T200000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:4bdede02-9348-4ec1-9e24-47dd188e7221@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270119T063000Z
+DTEND:20270119T080000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:c96c6a72-02a7-4bef-8d48-c83a53c07a9e@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270119T180000Z
+DTEND:20270119T200000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:e388ab46-4add-4287-9e33-4fd81db69bfc@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270120T063000Z
+DTEND:20270120T080000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:d0d6f651-d53d-4bc3-92b8-ea7a61f41cc9@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270120T093000Z
+DTEND:20270120T123000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:3a5e5e5c-ede1-4969-b9a2-b2b69ac8de08@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270120T170000Z
+DTEND:20270120T190000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:a8fb122c-7e84-4d4d-b139-2cfcb6206ae6@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270121T063000Z
+DTEND:20270121T080000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:28778581-81d2-4ccb-8895-036b1ba9d246@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270121T180000Z
+DTEND:20270121T200000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:06556ce7-d6d4-40ff-9754-7819d498352f@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270122T063000Z
+DTEND:20270122T084000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:e8a1bd3f-af11-4857-bc22-4ffa6150a135@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270124T073000Z
+DTEND:20270124T093000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:be65d674-aa95-4620-b28f-aed74d3f6839@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270125T063000Z
+DTEND:20270125T084000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:d14e64b5-35a2-4b7e-9dc3-8b44b511f7ae@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270125T180000Z
+DTEND:20270125T200000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:f6f159c6-6bfe-4e6b-bd02-db772f1f6aea@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270126T063000Z
+DTEND:20270126T080000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:f8705c1b-c890-4597-a8c3-087452a1f495@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270126T180000Z
+DTEND:20270126T200000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:1fe32a5b-ebf0-4454-a0a3-a9ee1374e744@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270127T063000Z
+DTEND:20270127T080000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:f4c25f05-12ef-4350-a1a1-787c65a12db0@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270127T093000Z
+DTEND:20270127T123000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:c9c8f5ff-3c45-4194-b61b-2262c290b5c4@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270127T170000Z
+DTEND:20270127T190000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:f4e21fa3-a102-45a3-96fc-df94a71fc336@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270128T063000Z
+DTEND:20270128T080000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:ddea9f69-e2a0-40e4-99ea-b087a2c28ef7@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270128T180000Z
+DTEND:20270128T200000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:0121ca4f-c73b-424d-976f-08afdde34184@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270129T063000Z
+DTEND:20270129T084000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:9ffd1141-a7cc-4cd1-84a3-58beb81309e5@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270131T073000Z
+DTEND:20270131T093000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:0d990b09-876f-4e78-8f05-05e6eee0037b@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270201T063000Z
+DTEND:20270201T084000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:7156e1e6-5311-430f-812e-a87a0693c555@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270201T180000Z
+DTEND:20270201T200000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:2af51a08-7a9b-4f1a-868d-1913288b6f50@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270202T063000Z
+DTEND:20270202T080000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:0d5bcc3c-a321-4351-a00b-9af7d79d3f4d@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270202T180000Z
+DTEND:20270202T200000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:b36fc1f8-9094-4924-9822-bf3fa6ca5110@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270203T063000Z
+DTEND:20270203T080000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:73b3e2cc-2e78-407b-8e8a-6fe61a185b28@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270203T093000Z
+DTEND:20270203T123000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:0a788561-9aea-49b8-8217-792e9e3e678c@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270203T170000Z
+DTEND:20270203T190000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:9f2aee9f-49cd-42f8-a2b2-f357cc815bd0@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270204T063000Z
+DTEND:20270204T080000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:cadced74-e0d6-49b9-bc71-4d1a68f25199@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270204T180000Z
+DTEND:20270204T200000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:dbdcae59-2320-4f9f-b2dd-db2afbc499ea@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270205T063000Z
+DTEND:20270205T084000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:1a9b62b7-a39e-445a-b18a-dc76992e00b0@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270207T073000Z
+DTEND:20270207T093000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:02650d1b-ace6-46b7-a7b8-277c22e8a80e@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270208T063000Z
+DTEND:20270208T084000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:8a520b90-3dd8-4248-98cf-85ddd916bef5@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270208T180000Z
+DTEND:20270208T200000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:95aed69e-d673-4893-ab98-7d64feb8a7a8@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270209T063000Z
+DTEND:20270209T080000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:4304599f-258b-46a6-8efa-06ade5f92449@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270209T180000Z
+DTEND:20270209T200000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:648a1f9a-35ef-4df7-bbe7-1a5d379046e6@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270210T063000Z
+DTEND:20270210T080000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:a7eb5b7f-3c22-47ec-b2f8-c4dc552c7229@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270210T093000Z
+DTEND:20270210T123000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:4c7cbdf4-ab98-41f1-8546-258005e3691b@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270210T170000Z
+DTEND:20270210T190000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:1949fa73-ff62-437b-a812-dae8e0f32660@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270211T063000Z
+DTEND:20270211T080000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:61014d21-0138-4574-a15e-d0c69fbc1587@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270211T180000Z
+DTEND:20270211T200000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:4a59d3e8-c194-4d65-945d-5837b56c1219@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270212T063000Z
+DTEND:20270212T084000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:5c68b661-f28c-4a09-99bf-223467ca1633@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270214T073000Z
+DTEND:20270214T093000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:e821648a-ef9e-43e1-9e61-f1b955c7cdb4@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270215T063000Z
+DTEND:20270215T084000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:0bdaae39-578a-4cd8-8d95-bd611d02789f@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270215T180000Z
+DTEND:20270215T200000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:b375ea83-9538-47d6-907e-4b9402c825fa@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270216T063000Z
+DTEND:20270216T080000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:f3f5d86d-5236-4f73-b252-0b6f315d672b@waterhoorn-lane-swim
+DTSTAMP:20261217T235822Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270216T180000Z
+DTEND:20270216T200000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+END:VCALENDAR
