@@ -3,28 +3,6 @@ VERSION:2.0
 PRODID:-//Waterhoorn Lane Swimming Auto//EN
 X-WR-TIMEZONE:Europe/Amsterdam
 BEGIN:VEVENT
-UID:cb22b743-d9e2-4278-9e20-1ac1dcb0425b@waterhoorn-lane-swim
-DTSTAMP:20261217T235822Z
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART:20261222T063000Z
-DTEND:20261222T080000Z
-LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
-DESCRIPTION:Optisport lane swimming timetable
-URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
- n-hoorn
-END:VEVENT
-BEGIN:VEVENT
-UID:0cfe8f39-8f30-4ee7-85fc-bb16968ccf5b@waterhoorn-lane-swim
-DTSTAMP:20261217T235822Z
-SUMMARY:Lane swimming - Wedstrijdbad
-DTSTART:20261222T180000Z
-DTEND:20261222T200000Z
-LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
-DESCRIPTION:Optisport lane swimming timetable
-URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
- n-hoorn
-END:VEVENT
-BEGIN:VEVENT
 UID:b8a0be02-c97f-49d3-b40d-7ad253274823@waterhoorn-lane-swim
 DTSTAMP:20261217T235822Z
 SUMMARY:Lane swimming - Wedstrijdbad
@@ -1020,6 +998,28 @@ DTSTAMP:20261222T043058Z
 SUMMARY:Lane swimming - Wedstrijdbad
 DTSTART:20270221T073000Z
 DTEND:20270221T093000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:0af3c284-36e8-5ad5-b793-7c7355765415@waterhoorn-lane-swim
+DTSTAMP:20261223T043038Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270222T063000Z
+DTEND:20270222T084000Z
+LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
+DESCRIPTION:Optisport lane swimming timetable
+URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
+ n-hoorn
+END:VEVENT
+BEGIN:VEVENT
+UID:a10f92e2-c2e0-5f9e-a719-d7a2096c97aa@waterhoorn-lane-swim
+DTSTAMP:20261223T043038Z
+SUMMARY:Lane swimming - Wedstrijdbad
+DTSTART:20270222T180000Z
+DTEND:20270222T200000Z
 LOCATION:Zwembad De Waterhoorn\, Holenweg 14E\, 1624 PB Hoorn
 DESCRIPTION:Optisport lane swimming timetable
 URL:https://www.optisport.nl/activiteiten/banenzwemmen/zwembad-de-waterhoor
